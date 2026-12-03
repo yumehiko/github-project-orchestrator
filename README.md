@@ -20,6 +20,10 @@ npx skills add yumehiko/github-project-orchestrator -g -a claude-code
 
 See the [skills CLI documentation](https://github.com/vercel-labs/skills) for more options.
 
+## Work intake
+
+Use [Project Work Manager](skills/project-work-manager/SKILL.md) when deciding which project and session should take a request. It routes each independently reviewable bundle; GitHub Project Orchestrator then manages implementation and review within that bundle. Install both if your agent handles both roles.
+
 ## Use
 
 Open your target repository and invoke the skill:
